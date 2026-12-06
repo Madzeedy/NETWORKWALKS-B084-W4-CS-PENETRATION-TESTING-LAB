@@ -3,7 +3,7 @@
 **1. Overview**
 This project involved a practical penetration testing exercise on the Mediroza General Hospital website as part of the Networkwalks Cybersecurity Internship.  The objective was to identify security weaknesses, examine how exposed resources could be accessed, and understand the risks associated with weak authentication and password protection.
 
-**2. Scope and Methodolog**y
+**2. Scope and Methodology**
 
 The exercise focused on the assigned target:
 
@@ -64,6 +64,7 @@ Staff Salary and Shareholder Records Retrieved
 <img width="698" height="502" alt="image" src="https://github.com/user-attachments/assets/fbc75f3e-2594-4fb1-bf21-99de3551cc16" />
 
 **6. Risk Rating**
+
 The identified vulnerabilities are classified according to their potential impact on the target system and the sensitivity of the information exposed.
 
 Finding	Risk Level
