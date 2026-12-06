@@ -43,18 +43,19 @@ Successfully accessed the patient portal
 <img width="1908" height="947" alt="image" src="https://github.com/user-attachments/assets/2c8c716d-eceb-4502-88ba-4b15adbb0341" />
 
 
-**Milestone 1**
+**Milestone 1,2 and 3**
 
 <img width="1912" height="862" alt="image" src="https://github.com/user-attachments/assets/484594ce-b9eb-4e9c-bc08-313fd9f0f2a2" />
 
-I managed to download and cracked the passwords of the reports
+I managed to download and crack the passwords of the reports
+
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/7654b03e-2cf1-474d-bdaf-ae70150efe4a" />
 
 <img width="1600" height="848" alt="image" src="https://github.com/user-attachments/assets/f98d1eef-3b97-4879-b454-cb8e38340bcc" />
 
 <img width="1600" height="769" alt="image" src="https://github.com/user-attachments/assets/b9e48682-7e8f-45b0-8507-68c40b2676a4" />
 
-**Milestone 2**
+
 
 Staff Salary and Shareholder Records Retrieved
 
@@ -62,10 +63,29 @@ Staff Salary and Shareholder Records Retrieved
 
 <img width="698" height="502" alt="image" src="https://github.com/user-attachments/assets/fbc75f3e-2594-4fb1-bf21-99de3551cc16" />
 
+**6. Risk Rating**
+The identified vulnerabilities are classified according to their potential impact on the target system and the sensitivity of the information exposed.
+
+Finding	Risk Level
+SQL Injection **->** Critical
+Weak PDF Password Protection **->**	High
+Exposed Database Backup **->**	Critical
+Sensitive Information Disclosure **->**	High
+
+**7. Recommendations and Remediation**
+
+The following measures are recommended to address the identified security weaknesses:
+
+SQL Injection: Use parameterized queries and validate user inputs.
+
+Weak PDF Password Protection: Apply strong passwords and secure PDF encryption.
+
+Exposed Database Backup: Restrict public access to backup files and store them securely.
+
+Sensitive Information Disclosure: Remove unnecessary sensitive information from publicly accessible files and metadata.
 
 
-
-**6. Conclusion**
+**8. Conclusion**
 
 This exercise provided hands-on experience with penetration testing techniques, PDF password security, metadata inspection, and the use of security tools in Kali Linux.
 
