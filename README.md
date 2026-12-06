@@ -68,9 +68,13 @@ Staff Salary and Shareholder Records Retrieved
 The identified vulnerabilities are classified according to their potential impact on the target system and the sensitivity of the information exposed.
 
 Finding	Risk Level
+
 SQL Injection **->** Critical
+
 Weak PDF Password Protection **->**	High
+
 Exposed Database Backup **->**	Critical
+
 Sensitive Information Disclosure **->**	High
 
 **7. Recommendations and Remediation**
